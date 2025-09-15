@@ -1,0 +1,145 @@
+@import url("https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  text-decoration: none;
+  list-style: none;
+  font-family: "josefin Sans" sans-serif;
+}
+
+/*scrolbar*/
+html::-webkit-scrollbar {
+  width: 10px;
+}
+
+html::-webkit-scrollbar-thumb {
+  background: crimson;
+  border-radius: 10px;
+}
+
+html::-webkit-scrollbar-track {
+  background: transparent;
+}
+/*Navbar */
+#navbar {
+  padding: 0px 9% 0px;
+}
+
+#logo img {
+  width: 190px;
+  margin-top: 3px;
+}
+.nav-item .nav-link {
+  color: black;
+  font-weight: 600;
+  transition: all 0.4s;
+}
+.nav-item .nav-link:hover {
+  color: crimson;
+}
+/*home*/
+.home {
+  display: flex;
+  padding: 5px 11% 80px;
+
+  margin-top: 40px;
+}
+.home .img {
+  flex: 1 1 300px;
+}
+.home .img img {
+  width: 100%;
+}
+.home-content {
+  flex: 1 1 400px;
+}
+.home-content h3 {
+  font-size: 40px;
+  font-weight: 700;
+}
+/* top section bölümü */
+.top-section {
+  padding: 10px 11% 100px;
+}
+
+.top-section .card-body h1 {
+  font-size: 25px;
+}
+.top-section .row .card img {
+  width: 200px;
+  margin: auto;
+}
+
+/* menu */
+.menu {
+  padding: 10px 11% 100px;
+}
+.menu .card:hover {
+  scale: 1.03;
+}
+
+/*our menu*/
+.our-menu {
+  padding: 10px 11% 100px;
+}
+.our-menu .card:hover {
+  scale: 1.03;
+}
+/* order */
+.order {
+  padding: 10px 11% 100px;
+}
+.order textarea {
+  resize: none;
+}
+/* review bölümü */
+.review {
+  padding: 10px 11% 100px;
+}
+.review .card img {
+  width: 100%;
+}
+.review h5 img {
+  width: 60px;
+  border-radius: 10px;
+}
+/* contact bölümü */
+.contact {
+  padding: 10px 11% 100px;
+}
+.contact .card {
+  background-color: rgb(125, 15, 37);
+  color: white;
+  padding: 15px;
+}
+.contact .card h2,
+p,
+i {
+  padding-bottom: 20px;
+}
+.contact textarea {
+  resize: none;
+}
+
+footer {
+  padding: 10px 11% 100px;
+}
+footer .f-logo img {
+  width: 250px;
+}
+
+footer .social i {
+  background-color: transparent;
+  padding: 10px;
+  color: black;
+  border-radius: 5px;
+  transition: all 0.3s;
+  cursor: pointer;
+}
+footer .social i:hover {
+  background-color: crimson;
+  color: white;
+  scale: 1;
+}
